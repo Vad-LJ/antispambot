@@ -1,0 +1,6 @@
+.env
+bot.db
+spam.log
+
+__pycache__/
+*.pyc
